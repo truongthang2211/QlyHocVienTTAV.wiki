@@ -13,7 +13,7 @@ Project quản lý học viên ở trung tâm anh văn
         - TKB như trên
         - Điểm như trên
     - Quản lý: Có thể quản lý các lớp, TKB , quản lý SV, quản lý điểm thi , quản lý TKB, quản lý học phí trong toàn bộ trung tâm AV
-        - Sinh viên được thăng lớp dựa vào điểm thi, TKB do quản lý làm,
+        - Sinh viên được thăng lớp dựa vào điểm thi
         - Điểm thi , TKB , Học phí như trên
     - Admin: Tạo lịch thi, quyết định học phí SV, thông báo, phân tích học viên
         - Lịch thi được admin cung cấp sau mỗi đợt
