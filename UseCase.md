@@ -1,7 +1,3 @@
 # Usecase
 
-Bấm [vào đây][Link UseCase] để vào trang usecase của dự án
-
-
-
-[Link UseCase]: https://online.visual-paradigm.com/share.jsp?id=313239333333392d31
+![UseCase1](https://user-images.githubusercontent.com/59715444/112477819-f7b6ba80-8da5-11eb-83aa-c86e9ccc6c01.png)
