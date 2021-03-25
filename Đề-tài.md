@@ -1,7 +1,7 @@
 # QlyHocVienTTAV
 Project quản lý học viên ở trung tâm anh văn
 - Đề tài
-    - Sinh Viên: Có thể xem điểm, thông tin cá nhân, xem lịch thi, xem TKB, xem thông tin học phí của mình
+    - Học viên: Có thể xem điểm, thông tin cá nhân, xem lịch thi, xem TKB, xem thông tin học phí, xem thông báo của mình
         - Điểm được giáo viên nhập vào sau mỗi kì thi
         - Thông tin cá nhân được nhập vào khi SV tham gia vào trung tâm
         - TKB do quản lí sắp xếp
@@ -13,7 +13,7 @@ Project quản lý học viên ở trung tâm anh văn
         - TKB như trên
         - Điểm như trên
     - Quản lý: Có thể quản lý các lớp, TKB , quản lý SV, quản lý điểm thi , quản lý TKB, quản lý học phí trong toàn bộ trung tâm AV
-        - Sinh viên được thăng lớp dựa vào điểm thi
+        - Sinh viên được thăng lớp dựa vào điểm thi, TKB do quản lý làm,
         - Điểm thi , TKB , Học phí như trên
     - Admin: Tạo lịch thi, quyết định học phí SV, thông báo, phân tích học viên
         - Lịch thi được admin cung cấp sau mỗi đợt
@@ -23,5 +23,8 @@ Project quản lý học viên ở trung tâm anh văn
         - Phân tích số lượng học viên đăng ký vào trung tâm, học viên nghỉ học, sự gia tăng điểm số của học viên theo từng đợt, ...
 
     ***Lưu ý: Sinh viên, giáo viên, quản lý, admin đều phải đăng nhập để thực hiện chức năng của mình***
-    
-    
+
+    - Đăng nhập và tài khoản
+        - Phần mềm sẽ không có chức năng đăng ký
+        - Tài khoản admin, người quản lý sẽ được tạo ở database
+        - Tài khoản học viên sẽ được phần mềm tự động tạo ra ngay sau khi admin hoặc người quản lý thực hiện chức năng "Thêm học viên"
