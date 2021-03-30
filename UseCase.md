@@ -1,4 +1,4 @@
 # Usecase
 
-![UseCase1](https://user-images.githubusercontent.com/59715444/112860397-f9ea8300-90dd-11eb-8960-82011315bf78.png)
+![UseCase1](https://user-images.githubusercontent.com/59715444/113006986-0505e780-91a0-11eb-8731-ffcaa2e357dc.png)
 
